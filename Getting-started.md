@@ -27,3 +27,9 @@ Create a configuration file in the classpath directory and configure the data so
 }
 ```
 ## Usage
+```
+Translator translator = new DefaultTranslator();
+String json = "{\"select\":\"sys_user\",\"fields\":\"*\",\"where\":\"id=1\"}";
+DataResultSet dataResultSet = translator.translate(json);
+Object data = dataResultSet.getData();
+```
