@@ -10,7 +10,7 @@ update：数据表
 }
 // 表别名
 {
-    "insert":"user as u" // 或者"user u"
+    "update":"user as u" // 或者"user u"
 }
 ```
 ## Values
