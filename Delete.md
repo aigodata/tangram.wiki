@@ -1,5 +1,5 @@
 删除
-# Attribute
+# 属性
 ## Type&Table
 key为操作类型, value为数据表
 update：数据表
