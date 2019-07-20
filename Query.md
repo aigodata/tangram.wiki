@@ -28,7 +28,7 @@ key为操作类型, value为数据表
 }
 ```
 ## Join
-多表关联Join操作, 需要在配置文件中预先配置表的关联关系[数据库表配置](https://github.com/aigodata/tangram/wiki/Column-Config).
+多表关联Join操作, 需要在[数据库表配置](https://github.com/aigodata/tangram/wiki/Column-Config)中预先配置表的关联关系.
 ### 类型
 ```
 {
@@ -143,8 +143,66 @@ where sex = 'male'
 	or (age >= 25 and age <= 40)
 	or age between 25 40
 ```
-
-
-
-
-
+## Group
+分组
+### 类型
+数组类型, 只有一个字段的时候可以写成字符.
+### 示例
+```
+{
+  "group":["username", "age"] // group by username, age
+}
+```
+## Order
+排序
+###类型
+数组类型, 每个数组元素是一个字段, 空格, 升序(asc)/降序(desc)连接的字符串. 默认为asc. 只有一个字段的时候可以直接写成字符串.
+### 示例
+```
+{
+  "order":["column_a desc", "column_b asc"] // order by age desc, username asc
+}
+```
+### 简写形式
+字段前面加上+，-符号。+代表升序，-代表降序
+```
+{
+  "order":["-age", "+username"] // order by age desc, username asc
+}
+```
+## Limit
+分页
+### 类型
+数组类型, [开始行数, 结束行数]
+### 示例
+```
+{
+  "limit":[6, 10]
+}
+```
+## Transaction
+事务, 由transaction节点包裹多个Json操作
+## 类型
+数组类型, 每个数组元素是一个常规的Json操作
+### 示例
+```
+{
+  "transaction":[
+    {
+      "insert":"table_a",
+      "values":{
+        "column_a":"v",
+        "column_b":1
+      }
+    },
+    {
+      "update":"table_b",
+      "values":{
+        "column_a":"v",
+        "column_b":2
+      }
+      "where":["column_c=1"]
+    }
+  ]
+}
+```
