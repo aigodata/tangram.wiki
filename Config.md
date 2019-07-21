@@ -5,7 +5,7 @@ Translator translator = new DefaultTranslator();
 // 自定义配置文件
 Translator translator = new DefaultTranslator(customConfigFile);
 ```
-## Attributes
+## 属性
 ### datasources
   数据源, Json对象类型, key为自定义的数据源名称, 值为Json对象类型的数据源信息.
 ```
