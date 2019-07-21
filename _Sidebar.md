@@ -4,7 +4,7 @@
 
 ## Configuration
 
-* [Table](https://github.com/aigodata/tangram/wiki/Config)
+* [Main Configuration](https://github.com/aigodata/tangram/wiki/Config)
 * [Table](https://github.com/aigodata/tangram/wiki/Table-Config)
 * [Column](https://github.com/aigodata/tangram/wiki/Column-Config)
 
