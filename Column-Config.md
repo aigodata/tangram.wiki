@@ -1,5 +1,5 @@
 数据表列配置
-## Attribute
+## 属性
 ### association
 表关联关系, Json对象
 ```
