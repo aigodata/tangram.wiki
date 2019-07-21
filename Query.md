@@ -6,9 +6,6 @@ key为操作类型, value为数据表
 1. detail：详细，单个结果
 2. query：查询，多个结果
 3. select：查询，同query
-4. insert：插入
-5. update：更新
-6. delete：删除
 ### 示例
 ```
 {
