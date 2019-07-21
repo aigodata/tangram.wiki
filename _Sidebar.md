@@ -1,22 +1,19 @@
 ## Getting Started
 
-* [Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-    * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [API Reference](http://onevcat.github.io/Kingfisher/)
+* [Getting Started with Kingfisher](https://github.com/aigodata/tangram/wiki/Getting-started)
 
-## Migration Guide
+## [Configuration](https://github.com/aigodata/tangram/wiki/Config)
 
-* [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
+* [Table](https://github.com/aigodata/tangram/wiki/Table-Config)
+* [Column](https://github.com/aigodata/tangram/wiki/Column-Config)
 
-## Communication
+## Usage
 
-* [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
-* [Ask a question](http://stackoverflow.com/search?q=kingfisher)
-* [Submit an issue](https://github.com/onevcat/Kingfisher/issues/new)
-* [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
+* [Query](https://github.com/aigodata/tangram/wiki/Query)
+* [Insert](https://github.com/aigodata/tangram/wiki/Insert)
+* [Update](https://github.com/aigodata/tangram/wiki/Update)
+* [Delete](https://github.com/aigodata/tangram/wiki/Delete)
+* [Translation](https://github.com/aigodata/tangram/wiki/Transaction)
+* [SQL](https://github.com/aigodata/tangram/wiki/SQL)
+* [Native](https://github.com/aigodata/tangram/wiki/%E6%95%B0%E6%8D%AE%E6%BA%90%E5%8E%9F%E7%94%9F%E8%AF%AD%E6%B3%95)
 
-## Information
-
-* [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
