@@ -1,9 +1,10 @@
 ## Getting Started
 
-* [Getting Started with Kingfisher](https://github.com/aigodata/tangram/wiki/Getting-started)
+* [Getting Started](https://github.com/aigodata/tangram/wiki/Getting-started)
 
-## [Configuration](https://github.com/aigodata/tangram/wiki/Config)
+## Configuration
 
+* [Table](https://github.com/aigodata/tangram/wiki/Config)
 * [Table](https://github.com/aigodata/tangram/wiki/Table-Config)
 * [Column](https://github.com/aigodata/tangram/wiki/Column-Config)
 
