@@ -22,7 +22,7 @@
     * table2.json
     ...
 ```
-## Attribute
+## 属性
 ### table (未实现)
 ### columns
 数据库表的列，Json对象，key为列名, value为列配置
