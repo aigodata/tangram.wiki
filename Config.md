@@ -12,7 +12,7 @@ Translator translator = new DefaultTranslator(customConfigFile);
 {
     "datasources": {
         "mydatasource": {
-            "url": "jdbc:mysql://localhost:5432/tangram",
+            "url": "jdbc:mysql://localhost:3306/tangram",
             "username": "tangram",
             "password": "123456",
 	    // 其他数据源属性
