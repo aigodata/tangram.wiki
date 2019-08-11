@@ -4,9 +4,6 @@
 ### 示例
 ```
 {
-    "insert":"user"
-}
-{
     "transaction":[
         {
             "insert":"table_a",
