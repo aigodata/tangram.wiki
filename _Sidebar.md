@@ -24,4 +24,5 @@
 * [Keyword](https://github.com/aigodata/tangram/wiki/Keyword)
 * [Placeholder](https://github.com/aigodata/tangram/wiki/Placeholder)
 
-
+## Datastores
+* [Elasticsearch](https://github.com/aigodata/tangram/wiki/Elasticsearch)
