@@ -3,13 +3,13 @@
 <dependency>
   <groupId>com.github.mengxianun</groupId>
   <artifactId>tangram-jdbc</artifactId>
-  <version>1.6.0</version>
+  <version>x.y.z</version>
 </dependency>
 ```
 ## Gradle
 ```
 dependencies {
-  implementation 'com.github.mengxianun:tangram-jdbc:1.6.0'
+  implementation 'com.github.mengxianun:tangram-jdbc:x.y.z'
 }
 ```
 ## Config File
