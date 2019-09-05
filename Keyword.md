@@ -13,7 +13,7 @@
 }
 ```
 # $uuid
-生成版本4 UUID
+Version 4 UUID
 ### 示例
 ```
 {
