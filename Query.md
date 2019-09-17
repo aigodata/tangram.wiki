@@ -24,6 +24,14 @@ key为操作类型, value为数据表
   "fields":["column_a", "column_b"]
 }
 ```
+## Distinct
+行数据去重
+### 示例
+```
+{
+  "select.distinct":"user"
+}
+```
 ## Join
 多表关联Join操作, 需要在[数据库表列配置](https://github.com/aigodata/tangram/wiki/Column-Config)中预先配置表的关联关系.
 ### 类型
